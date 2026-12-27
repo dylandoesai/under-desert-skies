@@ -1355,3 +1355,51 @@ a {
     font-size: 0.76rem;
   }
 }
+
+/* ==================== STORYTIME AUDIO & VIDEO STATUS ==================== */
+.storytime-banner {
+  margin-top: 32px;
+  background: linear-gradient(145deg, #131e36 0%, #1d2b48 100%);
+  border: 1.5px solid rgba(233, 185, 83, 0.38);
+  border-radius: var(--radius-lg);
+  padding: 30px 34px;
+  color: #fffaf0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  box-shadow: var(--shadow-soft);
+}
+.storytime-banner h3 {
+  font-family: var(--font-serif);
+  font-size: 1.38rem;
+  margin: 8px 0 8px;
+  color: #fffaf0;
+}
+.storytime-banner p {
+  margin: 0;
+  color: var(--ink-light);
+  max-width: 64ch;
+  font-size: 0.95rem;
+}
+.storytime-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 13px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: rgba(233, 185, 83, 0.16);
+  color: var(--gold-bright);
+  border: 1px solid rgba(233, 185, 83, 0.42);
+}
+@media (max-width: 768px) {
+  .storytime-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 24px 20px;
+  }
+}
